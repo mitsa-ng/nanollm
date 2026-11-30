@@ -10,6 +10,8 @@ an on-device LLM inference stack**, not to wrap one: the attention path, the
 KV cache layout, how a model graph maps onto matrix multiplications, and what
 the tokenizer actually does.
 
+Write-up: [What I learned writing an LLM inference runtime in 1,000 lines of C++](docs/writing-an-inference-runtime.md)
+
 ## What is implemented
 
 | Component | Notes |
